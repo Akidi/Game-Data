@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+
+<traits>
+	<category id="biology" name="#RTC_BIOLOGY_NAME" desc="#RTC_BIOLOGY_DESC">
+		<trait id="terraform" name="#RT_TERRAFORM_NAME" desc="#RT_TERRAFORM_DESC" flavor="#RT_TERRAFORM_FLAVOR" cost="0">
+			<tag id="planet_remove_conditions" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="highmetabolism" name="#RT_HIGHMETABOLISM_NAME" desc="#RT_HIGHMETABOLISM_DESC" flavor="#RT_HIGHMETABOLISM_FLAVOR" cost="-1">
+			<tag id="fast_consumption" /> <!-- Implemented in planet.as -->
+			<tag id="fast_reproduction" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="dextrous" name="#RT_DEXTROUS_NAME" desc="#RT_DEXTROUS_DESC" flavor="#RT_DEXTROUS_FLAVOR" cost="2">
+			<hook type="alter" func="Traits::increaseRepair" arg0="1.33" />
+		</trait>
+
+		<trait id="euphoric" name="#RT_EUPHORIC_NAME" desc="#RT_EUPHORIC_DESC" flavor="#RT_EUPHORIC_FLAVOR" cost="1">
+			<conflict id="eusocial" />
+			<conflict id="depressed" />
+			<tag id="low_luxuries_consumption" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="depressed" name="#RT_DEPRESSED_NAME" desc="#RT_DEPRESSED_DESC" flavor="#RT_DEPRESSED_FLAVOR" cost="-1">
+			<conflict id="euphoric" />
+			<conflict id="eusocial" />
+			<tag id="high_luxuries_consumption" /> <!-- Implemented in planet.as -->
+		</trait>
+	</category>
+
+	<category id="society" name="#RTC_SOCIETY_NAME" desc="#RTC_SOCIETY_DESC">
+		<trait id="capitalism" name="#RT_CAPITALISM_NAME" desc="#RT_CAPITALISM_DESC" flavor="#RT_CAPITALISM_FLAVOR" cost="1">
+			<conflict id="eusocial" />
+			<hook type="alter" func="Traits::increaseMiningRate" arg0="1.5" />
+			<tag id="lossy_mining" /> <!-- Implemented in Economy.as -->
+		</trait>
+
+		<trait id="slavery" name="#RT_SLAVERY_NAME" desc="#RT_SLAVERY_DESC" flavor="#RT_SLAVERY_FLAVOR" cost="1">
+			<hook type="alter" func="Traits::increaseLaborGen" arg0="2" />
+			<tag id="double_pop_labor" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="eusocial" name="#RT_EUSOCIAL_NAME" desc="#RT_EUSOCIAL_DESC" flavor="#RT_EUSOCIAL_FLAVOR" cost="-1">
+			<conflict id="capitalism" />
+			<conflict id="depressed" />
+			<conflict id="euphoric" />
+			<tag id="forever_indifferent" /> <!-- Implemented in planet.as / Available: / map_generation.as -->
+		</trait>
+	</category>
+
+	<category id="mentality" name="#RTC_MENTALITY_NAME" desc="#RTC_MENTALITY_DESC">
+		<trait id="rigid" name="#RT_RIGID_NAME" desc="#RT_RIGID_DESC" flavor="#RT_RIGID_FLAVOR" cost="-1">
+			<tag id="disable_civil_acts" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="efficient" name="#RT_EFFICIENT_NAME" desc="#RT_EFFICIENT_DESC" flavor="#RT_EFFICIENT_FLAVOR" cost="1">
+			<hook type="alter" func="Traits::increaseCargoSpace" arg0="3" />
+		</trait>
+
+		<trait id="scorchedearth" name="#RT_SCORCHEDEARTH_NAME" desc="#RT_SCORCHEDEARTH_DESC" flavor="#RT_SCORCHEDEARTH_FLAVOR" cost="2">
+			<tag id="planet_clear_on_lost" /> <!-- Implemented in planet.as -->
+		</trait>
+
+		<trait id="badlogistics" name="#RT_BADLOGISTICS_NAME" desc="#RT_BADLOGISTICS_DESC" flavor="#RT_BADLOGISTICS_FLAVOR" cost="-1">
+			<hook type="alter" func="Traits::increaseBuildCost" arg0="1.10" />
+		</trait>
+
+		<trait id="aiparanoid" name="#RT_AIPARANOID_NAME" desc="#RT_AIPARANOID_DESC" flavor="#RT_AIPARANOID_FLAVOR" cost="-1">
+			<tag id="no_computers" /> <!-- Implemented in Available: -->
+		</trait>
+	</category>
+
+	<category id="background" name="#RTC_BACKGROUND_NAME" desc="#RTC_BACKGROUND_DESC">
+		<trait id="developed" name="#RT_DEVELOPED_NAME" desc="#RT_DEVELOPED_DESC" flavor="#RT_DEVELOPED_FLAVOR" cost="2">
+			<conflict id="fledgling" />
+			<tag id="second_planet" /> <!-- Implemented in map_generation.as -->
+		</trait>
+
+		<trait id="bustling" name="#RT_BUSTLING_NAME" desc="#RT_BUSTLING_DESC" flavor="#RT_BUSTLING_FLAVOR" cost="3">
+			<conflict id="fledgling" />
+			<tag id="larger_homeworld" /> <!-- Implemented in map_generation.as -->
+		</trait>
+
+		<trait id="fledgling" name="#RT_FLEDGLING_NAME" desc="#RT_FLEDGLING_DESC" flavor="#RT_FLEDGLING_FLAVOR" cost="-2">
+			<conflict id="bustling" />
+			<conflict id="developed" />
+			<tag id="empty_homeworld" /> <!-- Implemented in map_generation.as -->
+		</trait>
+
+		<trait id="stripmined" name="#RT_STRIPMINED_NAME" desc="#RT_STRIPMINED_DESC" flavor="#RT_STRIPMINED_FLAVOR" cost="1">
+			<tag id="mined_homeworld" /> <!-- Implemented in map_generation.as -->
+		</trait>
+
+		<trait id="indebted" name="#RT_INDEBTED_NAME" desc="#RT_INDEBTED_DESC" flavor="#RT_INDEBTED_FLAVOR" cost="-2">
+			<tag id="half_exports" />
+		</trait>
+	</category>
+
+	<category id="technology" name="#RTC_TECHNOLOGY_NAME" desc="#RTC_TECHNOLOGY_DESC">
+		<trait id="shieldtech" name="#RT_SHIELDTECH_NAME" desc="#RT_SHIELDTECH_DESC" flavor="#RT_SHIELDTECH_FLAVOR" cost="1">
+			<hook type="apply" func="Traits::levelShields" arg0="1" />
+			<hook type="alter" func="subSysAlterations::increaseShieldAbsorption" arg0="0.15" />
+		</trait>
+
+		<trait id="enginetech" name="#RT_ENGINETECH_NAME" desc="#RT_ENGINETECH_DESC" flavor="#RT_ENGINETECH_FLAVOR" cost="1">
+			<hook type="alter" func="Traits::improveEngines" arg0="1.5" arg1="1.33" />
+		</trait>
+
+		<trait id="goodbiology" name="#RT_GOODBIOLOGY_NAME" desc="#RT_GOODBIOLOGY_DESC" flavor="#RT_GOODBIOLOGY_FLAVOR" cost="1">
+			<hook type="apply" func="Traits::levelBiology" arg0="2" />
+		</trait>
+
+		<trait id="randtech" name="#RT_RANDTECH_NAME" desc="#RT_RANDTECH_DESC" flavor="#RT_RANDTECH_FLAVOR" cost="1">
+			<hook type="apply" func="Traits::addRandomTech" arg0="3" />
+		</trait>
+
+		<trait id="jumpdrives" name="#RT_JUMPDRIVE_NAME" desc="#RT_JUMPDRIVE_DESC" flavor="#RT_JUMPDRIVE_FLAVOR" cost="2">
+			<tag id="start_jumpdrives" /> <!-- Implemented in Available:/Level: -->
+		</trait>
+	</category>
+
+	<!-- Doesn't work with new capitols -->
+	<trait id="nobank" name="#RT_NOBANK_NAME" desc="#RT_NOBANK_DESC" flavor="#RT_NOBANK_FLAVOR" cost="-4">
+		<conflict id="indebted" />
+		<tag id="no_bank" /> <!-- Implemented in planet.as / BasicEffects.as / Available:  -->
+	</trait>
+
+	<!-- Special traits that cannot be chosen by players -->
+	<trait id="remnants" /> <!-- Controls remnant technology -->
+
+	<!-- Traits that have been removed for now -->
+	<!--- Metalbolism: Constructing ANYTHING causes everyone to die :( -->
+	<trait id="metalbolism" name="#RT_METALBOLISM_NAME" desc="#RT_METALBOLISM_DESC" flavor="#RT_METALBOLISM_FLAVOR" cost="0">
+		<tag id="no_food" /> <!-- Implemented in planet.as / BasicEffects.as / map_generation.as / Available: -->
+		<tag id="consume_metals" /> <!-- Implemented in planet.as / BasicEffects.as / map_generation.as -->
+	</trait>
+
+	<!-- Breaks all the default designs :/ -->
+	<trait id="badcontractors" name="#RT_BADCONTRACTORS_NAME" desc="#RT_BADCONTRACTORS_DESC" flavor="#RT_BADCONTRACTORS_FLAVOR" cost="-2">
+		<hook type="alter" func="Traits::decreaseSpace" arg0="1" />
+	</trait>
+</traits>

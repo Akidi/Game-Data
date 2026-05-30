@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+
+<achievements>
+	<achievement id="BUILD_RINGWORLD" name="#ACHV_RINGWORLD_NAME" desc="#ACHV_RINGWORLD_DESC"
+		unlocked="Images/Achievements/ringworld_on.png" locked="Images/Achievements/ringworld_off.png" />
+
+	<achievement id="PLANETENGINE" name="#ACHV_PLANETENGINE_NAME" desc="#ACHV_PLANETENGINE_DESC"
+		unlocked="Images/Achievements/interstellartour_on.png" locked="Images/Achievements/interstellartour_off.png" />
+
+	<achievement id="DEST_PLANET" name="#ACHV_DEST_PLANET_NAME" desc="#ACHV_DEST_PLANET_DESC"
+		unlocked="Images/Achievements/destroy_1_on.png" locked="Images/Achievements/destroy_off.png" />
+
+	<achievement id="DEST_STAR" name="#ACHV_DEST_STAR_NAME" desc="#ACHV_DEST_STAR_DESC"
+		unlocked="Images/Achievements/destroy_2_on.png" locked="Images/Achievements/destroy_off.png" />
+
+	<achievement id="DEST_QUASAR" name="#ACHV_DEST_QUASAR_NAME" desc="#ACHV_DEST_QUASAR_DESC"
+		unlocked="Images/Achievements/destroy_3_on.png" locked="Images/Achievements/destroy_off.png" />
+
+	<achievement id="CARRIER_PARADOX" name="#ACHV_CARRIER_PARADOX_NAME" desc="#ACHV_CARRIER_PARADOX_DESC"
+		unlocked="Images/Achievements/carrierincarrier_on.png" locked="Images/Achievements/carrierincarrier_off.png" />
+
+	<achievement id="BOARD_SHIP" name="#ACHV_BOARD_NAME" desc="#ACHV_BOARD_DESC"
+		unlocked="Images/Achievements/redteamgo_on.png" locked="Images/Achievements/redteamgo_off.png" />
+
+	<achievement id="REMNANTS" name="#ACHV_REMNANTS_NAME" desc="#ACHV_REMNANTS_DESC"
+		unlocked="Images/Achievements/eliminateremnants_on.png" locked="Images/Achievements/eliminateremnants_off.png" />
+
+	<achievement id="OMNISCIENT" name="#ACHV_OMNISCIENT_NAME" desc="#ACHV_OMNISCIENT_DESC"
+		unlocked="Images/Achievements/omniscience_on.png" locked="Images/Achievements/omniscience_off.png" />
+
+	<achievement id="PLANETS_SMALL" name="#ACHV_PLANETS_SMALL_NAME" desc="#ACHV_PLANETS_SMALL_DESC"
+		target="1000"
+		unlocked="Images/Achievements/colonize_1_on.png" locked="Images/Achievements/colonize_1_off.png" />
+	<achievement id="PLANETS_MEDIUM" name="#ACHV_PLANETS_MEDIUM_NAME" desc="#ACHV_PLANETS_MEDIUM_DESC"
+		target="10000"
+		unlocked="Images/Achievements/colonize_2_on.png" locked="Images/Achievements/colonize_2_off.png" />
+	<achievement id="PLANETS_LARGE" name="#ACHV_PLANETS_LARGE_NAME" desc="#ACHV_PLANETS_LARGE_DESC"
+		target="100000"
+		unlocked="Images/Achievements/colonize_3_on.png" locked="Images/Achievements/colonize_3_off.png" />
+
+	<achievement id="SCALE_SMALL" name="#ACHV_SCALE_SMALL_NAME" desc="#ACHV_SCALE_SMALL_DESC"
+		unlocked="Images/Achievements/shipbuilding_1_on.png" locked="Images/Achievements/shipbuilding_off.png" />
+	<achievement id="SCALE_MEDIUM" name="#ACHV_SCALE_MEDIUM_NAME" desc="#ACHV_SCALE_MEDIUM_DESC"
+		unlocked="Images/Achievements/shipbuilding_2_on.png" locked="Images/Achievements/shipbuilding_off.png" />
+	<achievement id="SCALE_LARGE" name="#ACHV_SCALE_LARGE_NAME" desc="#ACHV_SCALE_LARGE_DESC"
+		unlocked="Images/Achievements/shipbuilding_3_on.png" locked="Images/Achievements/shipbuilding_off.png" />
+
+	<achievement id="TUTORIAL" name="#ACHV_TUTORIAL_NAME" desc="#ACHV_TUTORIAL_DESC"
+		unlocked="Images/Achievements/tutorial_on.png" locked="Images/Achievements/tutorial_off.png" />
+
+	<achievement id="BEAT_TRIVIAL" name="#ACHV_BEAT_TRIVIAL_NAME" desc="#ACHV_BEAT_TRIVIAL_DESC"
+		unlocked="Images/Achievements/wingame_1_on.png" locked="Images/Achievements/wingame_1_off.png" />
+
+	<achievement id="BEAT_HARDEST" name="#ACHV_BEAT_HARDEST_NAME" desc="#ACHV_BEAT_HARDEST_DESC"
+		unlocked="Images/Achievements/wingame_2_on.png" locked="Images/Achievements/wingame_2_off.png" />
+
+	<achievement id="BEAT_HARDEST_CHEATING" name="#ACHV_BEAT_HARDEST_CHEATING_NAME" desc="#ACHV_BEAT_HARDEST_CHEATING_DESC"
+		unlocked="Images/Achievements/wingame_3_on.png" locked="Images/Achievements/wingame_3_off.png" />
+
+	<achievement id="BEAT_SEVEN" name="#ACHV_BEAT_SEVEN_NAME" desc="#ACHV_BEAT_SEVEN_DESC"
+		unlocked="Images/Achievements/wingame_4_on.png" locked="Images/Achievements/wingame_4_off.png" />
+
+	<achievement id="MICROCLINE" name="#ACHV_MICROCLINE_NAME" desc="#ACHV_MICROCLINE_DESC"
+		unlocked="Images/Achievements/microcline_on.png" locked="Images/Achievements/microcline_off.png" />
+</achievements>

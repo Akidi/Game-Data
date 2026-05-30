@@ -1,0 +1,14 @@
+// (Colors are in hexadecimal argb format)
+// Space
+ff ff ff ff
+
+// Colors randomly chosen for empires
+ff ff 46 00
+ff 00 ae ae
+ff fe b3 00
+ff 9b 65 cf
+ff 00 cc 00
+ff ff 99 66
+ff 33 88 ff
+ff ff 00 9a
+ff ff ec 33

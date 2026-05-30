@@ -1,0 +1,2 @@
+PlanetExplosion: planet_explode
+StarExplosion: star_explode

@@ -1,0 +1,16 @@
+
+Name: RemnantCapitolNotification
+	OnOwnerChange: RemnantEffects::RemnantCapitolNotification
+
+Name: RemnantGateNotification
+	OnOwnerChange: RemnantEffects::RemnantGateNotification
+
+Name: WarpObject
+	Tick: RemnantEffects::NoVelocity
+	OnDeactive: RemnantEffects::WarpObject
+
+Name: WarpEvent
+	Value: AreaSize
+	Value: Duration
+
+	OnActive: RemnantEffects::WarpEvent

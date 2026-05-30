@@ -1,0 +1,12 @@
+//system_effects.txt
+//===========
+//Effect definitions that are used by systems to affect objects in them
+
+Name: DealDamage
+	Value: Period
+	Value: DamageFactor
+
+	Tick: SystemEffects::DealDamage
+
+Name: ReplenishChargeFuel
+	Tick: SystemEffects::ReplenishChargeFuel

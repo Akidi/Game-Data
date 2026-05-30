@@ -1,0 +1,9 @@
+orange: Images/Backgrounds/reddish.png
+teal: Images/Backgrounds/teal.png
+orange_yellow: Images/Backgrounds/orange.png
+purple: Images/Backgrounds/purple.png
+green: Images/Backgrounds/green.png
+salmon: Images/Backgrounds/tan.png
+light_blue: Images/Backgrounds/blue.png
+pink: Images/Backgrounds/pink.png
+yellow: Images/Backgrounds/yellow.png
